@@ -1,0 +1,9 @@
+{
+  "dependencies": [
+    "yaml-cpp",
+    "mongo-cxx-driver",
+    "libstemmer",
+    "utf8proc",
+    "cpp-httplib"
+  ]
+}

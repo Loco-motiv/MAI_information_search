@@ -1,0 +1,19 @@
+db:
+  uri: mongodb://localhost:27017
+  name: crawler
+  collection: pages
+
+logic:
+  delay: 1
+  user_agent: "Mozilla/5.0 (compatible; NewsBot/1.0)"
+
+  total_limit: 30000
+  per_domain_limit: 15000
+
+  sitemap_indexes:
+    mk:
+      index: https://www.mk.ru/sitemap/index.xml
+      include_prefix: https://www.mk.ru/sitemap/articles_sitemap_
+    interfax:
+      index: https://www.interfax.ru/SEO_SiteMapIndex.xml
+      include_prefix: https://www.interfax.ru/SEO_SiteMap_
